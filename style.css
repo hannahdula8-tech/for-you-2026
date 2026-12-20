@@ -1,0 +1,275 @@
+/* TO MY FAVORITE PERSON — pastel pink theme */
+:root{--pink:#f4a9c4;--deep:#b85e82;--rose:#d987a7;--pale:#fff1f6;--cream:#fffafc;--ink:#624653;--muted:#9a7d89;--line:#f3dce6;--white:#fff;--shadow:0 18px 55px rgba(177,105,137,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}button,a{font:inherit}a{color:inherit;text-decoration:none}.sparkle-layer{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#efc3d4 1px,transparent 1px);background-size:38px 38px;opacity:.23}
+.site-header{height:76px;padding:0 clamp(20px,6vw,90px);display:flex;align-items:center;justify-content:space-between;background:rgba(255,250,252,.88);backdrop-filter:blur(14px);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(243,220,230,.7)}.brand{font-family:"Playfair Display",serif;font-size:19px;color:var(--deep);display:flex;gap:9px;align-items:center}.brand span{font-family:"DM Sans",sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}nav{display:flex;gap:28px}nav a,.music-button{font-size:12px;color:var(--muted);transition:.2s}nav a:hover,.music-button:hover{color:var(--deep)}.music-button{border:1px solid var(--line);background:white;border-radius:30px;padding:10px 15px;color:var(--deep);cursor:pointer}.music-button span{margin-left:4px}.menu-toggle{display:none;border:0;background:none;color:var(--deep);font-size:22px}
+.section{padding:105px 24px;position:relative}.narrow{max-width:850px;margin:auto}.hero{min-height:690px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#fff2f7 0%,#fffafd 55%,#fce8f0 100%);overflow:hidden}.hero h1{font:500 clamp(58px,9vw,108px)/.99 "Playfair Display",serif;letter-spacing:-.055em;margin:17px 0 23px;color:#754d60}.hero h1 em,h2 em{font-weight:500;color:var(--deep)}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:700}.hero-copy,.section-copy{max-width:510px;color:var(--muted);font-size:14px;line-height:1.9;margin:0 auto}.primary-button{margin-top:32px;background:var(--deep);color:white;padding:15px 24px;border-radius:30px;font-size:12px;box-shadow:0 9px 25px #b85e8230;transition:.25s}.primary-button:hover{transform:translateY(-3px);background:#a94f73}.primary-button span{margin-left:12px}.hero-note{margin-top:62px;font:italic 17px "Caveat",cursive;color:#c58aa2}.hero-sticker{position:absolute;right:14%;bottom:17%;width:90px;height:90px;border:1px solid #e8b7ca;border-radius:50%;display:grid;place-content:center;transform:rotate(10deg);font:16px "Caveat",cursive;color:var(--deep)}.hero-sticker span{font-size:22px;text-align:center}.hero-decor{position:absolute;color:#e6a8bf;opacity:.7}.decor-one{font-size:80px;left:13%;top:20%;transform:rotate(-15deg)}.decor-two{font-size:70px;right:15%;top:22%;transform:rotate(15deg)}
+h2{font:500 clamp(37px,5vw,57px)/1.12 "Playfair Display",serif;letter-spacing:-.035em;margin:12px 0 18px;color:#754d60}.intro{text-align:center}.timeline{margin:65px auto 0;text-align:left;max-width:600px}.timeline-item{display:flex;gap:22px;padding-bottom:34px;position:relative}.timeline-item:not(:last-child):before{content:"";position:absolute;left:18px;top:39px;bottom:0;border-left:1px dashed #e7b6c9}.timeline-dot{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#fce8f0;color:var(--deep);z-index:1}.timeline-item small{font-size:9px;letter-spacing:.17em;color:var(--rose);font-weight:700}.timeline-item h3{font:500 21px "Playfair Display",serif;margin:7px 0}.timeline-item p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.memories,.garden{background:#fff4f8}.section-heading{text-align:center;margin:0 auto 45px}.photo-grid{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:center}.photo-card{margin:0;padding:12px 12px 17px;background:white;box-shadow:var(--shadow);border-radius:4px;transition:.25s}.photo-card:hover{transform:translateY(-7px) rotate(0)}.tilt-left{transform:rotate(-2deg)}.tilt-right{transform:rotate(2deg)}.photo-placeholder{aspect-ratio:4/5;background:linear-gradient(145deg,#fbe0ea,#fff1f6);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#d38aa7;gap:10px}.photo-placeholder span{font-size:42px}.photo-placeholder small{font-size:8px;letter-spacing:.17em}.photo-card figcaption{font:16px "Caveat",cursive;text-align:center;padding-top:13px;color:#805b6b}.photo-card figcaption small{display:block;font:9px "DM Sans",sans-serif;color:#b89aa7;margin-top:5px}.tiny-hint{text-align:center;font-size:10px;color:#b494a3;margin-top:28px}
+.letter-grid{max-width:850px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.letter-card{border:1px solid var(--line);background:white;border-radius:15px;padding:22px 10px;display:flex;align-items:center;flex-direction:column;gap:8px;color:var(--ink);cursor:pointer;transition:.25s}.letter-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e8b3c8}.letter-card span{font-size:27px;color:var(--rose)}.letter-card strong{font-size:11px}.letter-card small{font-size:9px;color:var(--muted)}
+.reasons{text-align:center}.reason-display{max-width:530px;margin:auto;padding:35px 25px;border:1px solid var(--line);border-radius:22px;background:white;box-shadow:var(--shadow)}.big-heart{display:block;font-size:53px;color:#e59ab6;animation:pulse 2s infinite}.reason-display p{font:italic 23px "Playfair Display",serif;line-height:1.5;min-height:70px}.outline-button{border:1px solid #e6b4c8;color:var(--deep);background:white;border-radius:30px;padding:11px 18px;font-size:11px;cursor:pointer}.outline-button:hover{background:var(--pale)}
+.playlist{background:linear-gradient(130deg,#fff9fb,#fceaf1)}.playlist-card{max-width:850px;margin:auto;display:grid;grid-template-columns: .9fr 1.1fr;align-items:center;gap:55px;background:white;padding:48px;border-radius:25px;box-shadow:var(--shadow)}.record-art{position:relative;display:grid;place-items:center;min-height:260px;background:#fdf0f5;border-radius:18px}.record{width:190px;height:190px;border-radius:50%;background:repeating-radial-gradient(circle,#5d4652 0 2px,#493641 3px 5px);display:grid;place-items:center;animation:spin 12s linear infinite paused}.record.playing{animation-play-state:running}.record span{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#eeb2c8;color:white;font-size:26px}.record-sparkle{position:absolute;right:22%;top:18%;font-size:36px;color:#d88eaa}.playlist-info h2{font-size:42px}.playlist-info>p:not(.eyebrow):not(.tiny-hint){font-size:13px;line-height:1.8;color:var(--muted)}.audio-controls{display:flex;align-items:center;gap:14px;margin-top:24px}.play-control{width:42px;height:42px;border:0;border-radius:50%;background:var(--deep);color:white;cursor:pointer}.track-info{display:flex;flex-direction:column;gap:4px}.track-info strong{font-size:12px}.track-info small{font-size:10px;color:var(--muted)}.playlist-info .tiny-hint{text-align:left;line-height:1.7}
+.flower-garden{max-width:650px;margin:20px auto 0;min-height:220px;display:flex;align-items:flex-end;justify-content:center;gap:35px;padding:20px}.flower{width:75px;height:120px;border:0;background:transparent;cursor:pointer;position:relative;color:#dc8eaa}.flower:before{content:"";position:absolute;width:3px;height:65px;background:#a9c5a1;bottom:0;left:50%;border-radius:4px}.flower span{position:absolute;bottom:49px;left:50%;transform:translateX(-50%);font-size:66px;transition:.25s;text-shadow:0 4px 12px #d88eaa33}.flower:hover span{transform:translateX(-50%) scale(1.18) rotate(12deg)}.flower-two{color:#e6b4c6;transform:translateY(-25px)}.flower-three{color:#d98baa}.flower-four{color:#edc1d1;transform:translateY(-13px)}.flower-five{color:#d98baa}.flower-message{text-align:center;font:italic 19px "Playfair Display",serif;color:var(--deep);min-height:30px}
+.counter-card{max-width:430px;margin:auto;padding:40px 25px;text-align:center;background:white;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.counter-number{font:500 clamp(60px,10vw,90px)/1 "Playfair Display",serif;color:var(--deep)}.counter-card>p{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.counter-divider{width:45px;height:1px;background:#e9bdce;margin:28px auto}.counter-card .anniversary-label{font-size:9px}.counter-card>strong{font:20px "Playfair Display",serif}.countdown{font-size:11px;color:var(--rose);margin-top:17px}
+.final-letter{background:#fff3f7;text-align:center}.envelope-wrap{max-width:600px;margin:auto}.envelope{margin-top:30px;width:190px;height:125px;border:1px solid #e8b4c9;background:linear-gradient(145deg,#f6cbd9,#e9a9c1);position:relative;cursor:pointer;box-shadow:0 12px 30px #b85e8220;transition:.25s;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.envelope:before{content:"";position:absolute;inset:0;background:#fbe1ea;clip-path:polygon(0 0,50% 58%,100% 0);border-bottom:1px solid #e8b4c9}.envelope:after{content:"";position:absolute;inset:0;background:#edb6ca;clip-path:polygon(0 100%,50% 45%,100% 100%)}.envelope:hover{transform:translateY(-7px)}.envelope-heart{position:absolute;z-index:2;left:calc(50% - 14px);top:48px;color:white;font-size:28px}.envelope-label{position:absolute;z-index:2;bottom:12px;left:0;right:0;color:#9f5875;font:15px "Caveat",cursive}
+footer{padding:30px 24px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;background:#fffafd;color:var(--deep);font:16px "Caveat",cursive}footer small,footer a{font:10px "DM Sans",sans-serif;color:var(--muted)}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-backdrop{position:absolute;inset:0;background:rgba(72,42,57,.42);backdrop-filter:blur(5px)}.modal-paper{position:relative;width:min(100%,510px);padding:48px 42px;background:#fffafc;border:1px solid #f1d5e0;box-shadow:0 25px 80px #40233435;border-radius:5px;animation:appear .3s ease}.modal-paper h2{font-size:38px}.modal-paper>p:not(.eyebrow){font:17px/1.9 "Playfair Display",serif;color:#806675;white-space:pre-line}.modal-close{position:absolute;right:16px;top:12px;border:0;background:none;font-size:25px;color:var(--muted);cursor:pointer}.signature{display:block;text-align:right;font:22px "Caveat",cursive;color:var(--deep);margin-top:25px}
+@keyframes pulse{50%{transform:scale(1.1)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes appear{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:850px){nav{gap:14px}.photo-grid{grid-template-columns:repeat(2,1fr);max-width:550px}.letter-grid{grid-template-columns:repeat(3,1fr)}.playlist-card{gap:25px;padding:32px}.hero-sticker{right:8%;bottom:12%}}
+@media(max-width:620px){.site-header{height:65px;padding:0 18px}.brand span{font-size:9px}.menu-toggle{display:block;margin-left:auto;margin-right:14px}nav{display:none;position:absolute;top:65px;left:0;right:0;padding:18px 25px;background:#fffafd;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}nav.open{display:flex}.music-button{padding:9px 12px}.section{padding:78px 20px}.hero{min-height:620px}.hero h1{font-size:65px}.hero-sticker{width:70px;height:70px;right:7%;bottom:9%}.decor-one{left:4%;top:16%;font-size:55px}.decor-two{right:6%;top:15%;font-size:48px}.photo-grid{gap:12px}.photo-card{padding:8px 8px 12px}.photo-card figcaption{font-size:14px}.letter-grid{grid-template-columns:repeat(2,1fr)}.letter-card:last-child{grid-column:1/-1}.playlist-card{grid-template-columns:1fr;padding:24px}.record-art{min-height:210px}.record{width:155px;height:155px}.playlist-info h2{font-size:36px}.flower-garden{gap:5px;padding:10px 0;min-height:180px}.flower{width:60px;transform:scale(.85)}.flower-two,.flower-four{transform:translateY(-15px) scale(.85)}.modal-paper{padding:40px 25px}.modal-paper h2{font-size:32px}footer{justify-content:center;text-align:center;flex-direction:column}}
+
+/* Museum of Us: four independent Quick Snap-style galleries */
+.museum-collections{max-width:900px;margin:0 auto;display:grid;gap:42px}
+.museum-collection{min-width:0}
+.museum-collection-heading{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin:0 0 13px;padding:0 3px}
+.museum-collection-heading h3{font:500 27px "Playfair Display",serif;color:#805b6b;margin:0}
+.museum-collection-heading span{font:italic 13px "Caveat",cursive;color:#b494a3}
+.museum-carousel{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;align-items:center;gap:14px}
+.museum-viewport{overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:12px;touch-action:pan-x}
+.museum-viewport::-webkit-scrollbar{display:none}
+.museum-track{display:flex;gap:12px}
+.museum-slide{flex:0 0 100%;min-width:0;margin:0;padding:10px 10px 15px;background:#fff;box-shadow:var(--shadow);border:1px solid #f7e5ec;border-radius:10px;scroll-snap-align:center;scroll-snap-stop:always}
+.museum-image-wrap{height:clamp(260px,48vw,440px);overflow:hidden;background:#fbe8f0;border-radius:6px}
+.museum-photo{display:block;width:100%;height:100%;object-fit:cover;background:#fbe8f0}
+.museum-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#f8dce7,#fff3f7);color:#d38aa7}
+.museum-placeholder span{font-size:64px}
+.museum-placeholder small{font-size:9px;letter-spacing:.18em}
+.museum-slide figcaption{padding-top:12px;text-align:center;font:21px "Caveat",cursive;color:#805b6b}
+.museum-slide figcaption small{display:block;margin-top:4px;font:10px "DM Sans",sans-serif;color:#b89aa7}
+.museum-arrow{width:40px;height:40px;border:1px solid #e8bfd0;border-radius:50%;background:#fff;color:var(--deep);font-size:28px;line-height:1;cursor:pointer;transition:.2s}
+.museum-arrow:hover{background:#fce8f0;transform:scale(1.06)}
+.museum-footer{max-width:900px;margin:12px auto 0;display:flex;justify-content:space-between;align-items:center;color:var(--rose);font-size:10px;letter-spacing:.08em}
+.museum-swipe-hint{color:#b494a3;letter-spacing:0}
+@media(max-width:620px){.museum-collections{gap:32px}.museum-collection-heading h3{font-size:23px}.museum-collection-heading span{font-size:12px}.museum-carousel{grid-template-columns:30px minmax(0,1fr) 30px;gap:7px}.museum-arrow{width:30px;height:30px;font-size:22px}.museum-slide{padding:8px 8px 13px}.museum-image-wrap{height:clamp(250px,82vw,390px)}.museum-slide figcaption{font-size:19px}.museum-footer{padding:0 2px}.museum-swipe-hint{font-size:9px}}
+
+/* Museum of Us — keep the original four-Polaroid layout; tap to enlarge. */
+.museum-collections{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:center}
+.museum-card{min-width:0;width:100%;border:0;text-align:center;cursor:pointer;margin:0;padding:10px 10px 15px;background:#fff;box-shadow:var(--shadow);border-radius:4px;transition:transform .25s,box-shadow .25s;color:var(--ink)}
+.museum-card:nth-child(odd){transform:rotate(-2deg)}.museum-card:nth-child(even){transform:rotate(2deg)}
+.museum-card:hover,.museum-card:focus-visible{transform:translateY(-8px) rotate(0) scale(1.025);box-shadow:0 22px 55px rgba(177,105,137,.2);outline:none}
+.museum-card-image{aspect-ratio:4/5;overflow:hidden;background:#fbe8f0}
+.museum-card-image .museum-photo{width:100%;height:100%;object-fit:cover;display:block}
+.museum-card-image .museum-placeholder{height:100%;min-height:0}
+.museum-card-image .museum-placeholder span{font-size:42px}
+.museum-card-image .museum-placeholder small{font-size:8px}
+.museum-card-caption{display:block;padding-top:13px;font:19px "Caveat",cursive;color:#805b6b}
+.museum-card>small{display:block;margin-top:4px;font:9px "DM Sans",sans-serif;color:#b89aa7}
+.museum-viewer{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.museum-viewer.open{display:flex}
+.museum-viewer-backdrop{position:absolute;inset:0;border:0;background:rgba(65,39,52,.58);backdrop-filter:blur(7px);cursor:pointer}
+.museum-viewer-panel{position:relative;z-index:1;width:min(680px,94vw);max-height:94vh;overflow:auto;padding:27px 30px 22px;background:#fff9fc;border:1px solid #f2dce6;border-radius:16px;box-shadow:0 30px 90px rgba(55,27,41,.28);animation:museumPop .24s ease-out}
+@keyframes museumPop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.museum-viewer-close{position:absolute;right:16px;top:10px;border:0;background:transparent;color:#a65e7d;font-size:30px;cursor:pointer;line-height:1}
+.museum-viewer-eyebrow{text-align:center;margin:0 0 4px;font-size:9px;letter-spacing:.2em;color:var(--rose);font-weight:700}
+.museum-viewer-title{text-align:center;margin:0 0 18px;font:500 31px "Playfair Display",serif;color:#805b6b}
+.museum-viewer-carousel{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;align-items:center;gap:12px}
+.museum-viewer-viewport{overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}
+.museum-viewer-viewport::-webkit-scrollbar{display:none}
+.museum-viewer-track{display:flex;gap:12px}
+.museum-viewer-slide{flex:0 0 100%;min-width:0;margin:0;padding:12px 12px 16px;background:white;box-shadow:0 12px 34px rgba(177,105,137,.13);border:1px solid #f5e2ea;scroll-snap-align:center;scroll-snap-stop:always}
+.museum-viewer-image{height:min(58vh,480px);min-height:230px;overflow:hidden;background:#fbe8f0}
+.museum-viewer-image .museum-photo{display:block;width:100%;height:100%;object-fit:contain;background:#fbe8f0}
+.museum-viewer-image .museum-placeholder{height:100%}
+.museum-viewer-image .museum-placeholder span{font-size:70px}
+.museum-viewer-slide figcaption{padding-top:13px;text-align:center;font:22px "Caveat",cursive;color:#805b6b}
+.museum-viewer-slide figcaption small{display:block;margin-top:4px;font:10px "DM Sans",sans-serif;color:#b89aa7}
+.museum-viewer-arrow{width:36px;height:36px;border:1px solid #e8bfd0;border-radius:50%;background:white;color:var(--deep);font-size:26px;line-height:1;cursor:pointer}
+.museum-viewer-arrow:hover{background:#fce8f0}
+.museum-viewer-footer{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:#b494a3;font-size:10px}
+body.museum-viewer-open{overflow:hidden}
+@media(max-width:700px){.museum-collections{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}.museum-card{padding:8px 8px 12px}.museum-card-caption{font-size:18px}.museum-viewer{padding:12px}.museum-viewer-panel{padding:26px 12px 18px;width:100%}.museum-viewer-carousel{grid-template-columns:28px minmax(0,1fr) 28px;gap:6px}.museum-viewer-arrow{width:27px;height:27px;font-size:21px}.museum-viewer-image{height:58vh;min-height:220px}.museum-viewer-slide{padding:8px 8px 13px}}
+
+/* Free, customizable garden */
+.garden-intro{max-width:650px;margin:0 auto 28px;text-align:center;color:var(--muted);font:17px/1.8 "Playfair Display",serif}
+.garden-builder{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:24px;align-items:start;text-align:left}
+.garden-tools{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.garden-tool-group+ .garden-tool-group{margin-top:22px;padding-top:18px;border-top:1px solid #f5e5eb}
+.garden-tool-group h3{margin:0 0 4px;font:500 22px "Playfair Display",serif;color:#805b6b}
+.garden-tool-group p{margin:0 0 12px;font-size:11px;color:var(--muted)}
+.garden-picker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-height:240px;overflow:auto;padding:2px}
+.garden-choice{min-width:0;min-height:68px;border:1px solid #f2dce6;border-radius:10px;background:#fff9fc;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px 3px;transition:.18s}
+.garden-choice>span{font-size:25px;line-height:1.2}.garden-choice small{font-size:9px;text-align:center;line-height:1.2;color:#987a88}
+.garden-choice:hover,.garden-choice.selected{background:#fdebf2;border-color:#d987a7;transform:translateY(-2px);box-shadow:0 5px 14px #d987a722}
+.animal-picker{grid-template-columns:repeat(4,minmax(0,1fr))}
+.garden-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.garden-action{border:1px solid #edccda;border-radius:20px;padding:8px 12px;background:#fff7fa;color:#9c5d78;font-size:10px;cursor:pointer}
+.garden-action.active,.garden-action:hover{background:#f5dce7;border-color:#d987a7}
+.garden-action.garden-clear{margin-left:auto}
+.garden-selection{min-height:32px;margin:13px 0 0;padding:9px 11px;border-radius:9px;background:#fff4f8;color:#a86c86;font-size:11px;line-height:1.5}
+.garden-landscape-wrap{min-width:0}
+.garden-landscape{height:560px;position:relative;overflow:hidden;border:8px solid #fff;border-radius:18px;background:linear-gradient(#dff2f5 0%,#eff8ef 56%,#b9d9a8 56%,#8fbd83 100%);box-shadow:0 18px 45px #7d9b7730;isolation:isolate;cursor:crosshair;touch-action:pan-y}
+.garden-sun{position:absolute;right:9%;top:7%;font-size:52px;color:#f6cb70;filter:drop-shadow(0 5px 7px #e9c47b55)}
+.garden-cloud{position:absolute;color:#fff;font-size:62px;opacity:.8}.cloud-a{top:12%;left:12%}.cloud-b{top:24%;right:25%;font-size:42px}
+.garden-ground{position:absolute;left:-10%;right:-10%;bottom:-17%;height:43%;border-radius:50% 50% 0 0;background:repeating-linear-gradient(12deg,#9bc68a 0 18px,#8fba80 18px 36px);z-index:-0}
+.garden-empty-note{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);text-align:center;color:#648d66;font:italic 27px "Caveat",cursive;pointer-events:none;opacity:.85}
+.garden-empty-note span{font:10px "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.garden-empty-note[hidden]{display:none}
+.garden-piece{position:absolute;z-index:3;transform:translate(-50%,-50%);border:0;background:transparent;padding:3px;cursor:grab;touch-action:none;display:flex;flex-direction:column;align-items:center;gap:0;filter:drop-shadow(0 3px 2px #456b4630)}
+.garden-piece:active{cursor:grabbing;z-index:5}.garden-piece>span{font-size:clamp(27px,4vw,46px);line-height:1.12}.garden-animal>span{font-size:clamp(38px,5vw,62px)}
+.garden-piece small{max-width:100px;padding:2px 5px;border-radius:8px;background:#fffdf0d9;color:#6e765b;font-size:8px;white-space:nowrap}
+.garden-canvas-hint{text-align:center;color:#a68b97;font-size:10px;margin:10px 0 0}
+@media(max-width:800px){.garden-builder{grid-template-columns:1fr}.garden-picker{grid-template-columns:repeat(5,minmax(0,1fr));max-height:210px}.garden-landscape{height:460px}}
+@media(max-width:480px){.garden-tools{padding:16px}.garden-picker{grid-template-columns:repeat(4,minmax(0,1fr))}.garden-landscape{height:400px;border-width:5px}.garden-empty-note{font-size:23px}.garden-piece>span{font-size:30px}.garden-animal>span{font-size:42px}}
+
+/* Secret Garden — illustrated floating garden inspired by the supplied reference */
+.garden.section{padding-top:92px;padding-bottom:90px;background:#fffef3}
+.secret-garden-stage{position:relative;max-width:1180px;min-height:680px;margin:0 auto;overflow:hidden;background:#fffef3;color:#225d3b}
+.secret-garden-title{position:relative;z-index:2;margin:0 0 12px;text-align:center;font:600 clamp(27px,3.4vw,40px) "Caveat",cursive;letter-spacing:.02em;color:#17633e}
+.garden-sky-flower{position:absolute;z-index:1;font-size:clamp(22px,3vw,36px);opacity:.88;filter:saturate(.8);pointer-events:none}
+.sky-flower-one{top:11%;left:4%}.sky-flower-two{top:18%;left:37%}.sky-flower-three{top:13%;right:6%}.sky-flower-four{top:37%;left:1%}.sky-flower-five{top:32%;right:29%}.sky-flower-six{bottom:11%;left:7%}
+.garden-landscape-wrap{position:absolute;left:4%;top:19%;width:61%;height:69%;display:flex;align-items:center;justify-content:center;min-width:0}
+.garden-landscape{position:relative;width:100%;height:100%;overflow:hidden;border:0;border-radius:48% 52% 43% 57% / 43% 39% 61% 57%;background:
+ radial-gradient(ellipse at 32% 23%,#9bd75b 0 3%,transparent 17%),
+ radial-gradient(ellipse at 73% 29%,#80c84c 0 5%,transparent 20%),
+ radial-gradient(ellipse at 35% 75%,#83c84c 0 6%,transparent 21%),
+ radial-gradient(ellipse at 68% 72%,#8ed253 0 4%,transparent 18%),
+ linear-gradient(145deg,#a4dc62,#70bd3e 55%,#5ba933);box-shadow:0 20px 0 #316c27,0 29px 0 #253e2c,0 35px 28px #304b2b55;isolation:isolate;cursor:crosshair;touch-action:pan-y}
+.garden-landscape:before{content:"";position:absolute;inset:0;border-radius:inherit;background-image:radial-gradient(ellipse,#548e3b88 1px,transparent 2px),radial-gradient(ellipse,#4d8d3780 1.5px,transparent 3px),repeating-linear-gradient(112deg,transparent 0 34px,#4e9b3b22 35px 37px,transparent 38px 70px);background-size:29px 25px,47px 39px,auto;opacity:.65;pointer-events:none;z-index:0}
+.garden-landscape:after{content:"";position:absolute;inset:3%;border:1px solid #c2ed8060;border-radius:inherit;pointer-events:none;z-index:0}
+.garden-grass-detail{position:absolute;z-index:1;width:42px;height:28px;opacity:.42;background:repeating-linear-gradient(78deg,transparent 0 5px,#397c32 6px 8px,transparent 9px 13px);clip-path:polygon(0 100%,8% 25%,15% 100%,27% 0,35% 100%,47% 20%,55% 100%,70% 5%,78% 100%,90% 28%,100% 100%);pointer-events:none}
+.grass-one{top:13%;left:27%}.grass-two{top:31%;right:18%;transform:scale(1.2)}.grass-three{bottom:18%;left:19%;transform:scale(1.3)}.grass-four{bottom:28%;right:29%}
+.garden-empty-note{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;text-align:center;color:#397c37;font:italic 30px "Caveat",cursive;pointer-events:none;opacity:.76}
+.garden-empty-note span{font:10px "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase}.garden-empty-note[hidden]{display:none}
+.garden-tools{position:absolute;z-index:4;right:2%;top:39%;width:27%;max-height:52%;overflow:auto;background:transparent;border:0;border-radius:0;padding:0 5px 8px;box-shadow:none;text-align:center}
+.garden-panel-heading{margin:0 0 4px;font:500 17px "Caveat",cursive;color:#315a3c}.garden-panel-copy{margin:0 auto 12px;max-width:230px;font-size:9px;line-height:1.5;color:#697d64}
+.garden-tool-group+ .garden-tool-group{margin-top:10px;padding-top:8px;border-top:1px dashed #78946d66}.garden-tool-group h3{margin:0 0 6px;font:500 15px "Caveat",cursive;color:#315a3c}
+.garden-picker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;max-height:116px;overflow:auto;padding:4px;background:#fffef3d9;border:1px dashed #536b4b;border-radius:4px}
+.garden-choice{min-width:0;min-height:47px;border:1px solid #e8ead8;border-radius:7px;background:#fffef3;color:#315a3c;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:3px 2px;transition:.18s}
+.garden-choice>span{font-size:22px;line-height:1.1}.garden-choice small{font-size:7px;text-align:center;line-height:1.1;color:#68785c}.garden-choice:hover,.garden-choice.selected{background:#e9f5d8;border-color:#6a9b54;transform:translateY(-1px);box-shadow:0 3px 8px #416b3322}
+.animal-picker{grid-template-columns:repeat(2,minmax(0,1fr));max-height:100px}
+.garden-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin-top:9px}.garden-action{border:1px solid #91aa7e;border-radius:18px;padding:6px 9px;background:#fffef3;color:#315a3c;font-size:8px;cursor:pointer}.garden-action.active,.garden-action:hover{background:#e6f2d8;border-color:#4d8747}.garden-action.garden-clear{margin-left:0}
+.garden-selection{min-height:25px;margin:7px 0 0;padding:5px 7px;border-radius:6px;background:#f7f8e9;color:#55744b;font-size:8px;line-height:1.4}
+.garden-piece{z-index:3;filter:drop-shadow(0 2px 1px #315b2b44)}.garden-piece>span{font-size:clamp(25px,3.2vw,42px)}.garden-animal>span{font-size:clamp(35px,4.4vw,56px)}.garden-piece small{background:#fffef0d9;color:#456b3d;font-size:7px}
+.garden-canvas-hint{position:absolute;bottom:1.5%;left:5%;right:5%;text-align:center;color:#87977c;font-size:9px;margin:0}.flower-message{margin-top:22px;color:#6d8a61}
+@media(max-width:800px){.secret-garden-stage{min-height:850px}.garden-landscape-wrap{left:7%;top:15%;width:86%;height:48%}.garden-tools{left:8%;right:8%;top:66%;width:84%;max-height:28%;}.garden-picker{grid-template-columns:repeat(6,minmax(0,1fr));max-height:100px}.animal-picker{grid-template-columns:repeat(4,minmax(0,1fr));max-height:78px}.garden-panel-copy{margin-bottom:6px}.garden-tool-group+ .garden-tool-group{margin-top:7px;padding-top:5px}.garden-sky-flower{font-size:24px}}
+@media(max-width:480px){.secret-garden-stage{min-height:820px}.secret-garden-title{font-size:30px}.garden-landscape-wrap{top:14%;height:43%;left:3%;width:94%}.garden-tools{top:60%;left:4%;right:4%;width:92%;max-height:36%}.garden-picker{grid-template-columns:repeat(5,minmax(0,1fr));max-height:112px}.animal-picker{grid-template-columns:repeat(4,minmax(0,1fr));max-height:82px}.garden-choice{min-height:43px}.garden-choice>span{font-size:20px}.garden-actions{margin-top:6px}.garden-selection{margin-top:5px}.garden-empty-note{font-size:23px}.garden-piece>span{font-size:29px}.garden-animal>span{font-size:39px}}
+
+
+/* Mini streaming-style playlist */
+.playlist-card-expanded{align-items:start}
+.now-playing{display:flex;align-items:center;gap:12px;margin-top:22px;padding:13px;background:#fff8fb;border:1px solid #f5e4ec;border-radius:14px}
+.now-playing-cover,.song-row-cover{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:linear-gradient(145deg,#f7d5e2,#fff0f6);color:#bd6d8d;font-size:22px}
+.now-playing-cover img,.song-row-cover img{width:100%;height:100%;object-fit:cover}
+.now-playing-text{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
+.now-playing-text strong{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.now-playing-text small{font-size:10px;color:var(--muted)}
+.song-progress-wrap{margin:13px 2px 20px}
+.song-progress{width:100%;height:4px;accent-color:var(--deep);cursor:pointer}
+.song-times{display:flex;justify-content:space-between;margin-top:4px;color:#b494a3;font-size:9px}
+.playlist-list-heading{display:flex;justify-content:space-between;margin:0 2px 8px;color:#b47a93;font-size:9px;font-weight:700;letter-spacing:.15em}
+.song-list{display:grid;gap:5px;max-height:245px;overflow-y:auto}
+.song-row{display:flex;align-items:center;gap:11px;width:100%;padding:8px;border:0;border-radius:11px;background:transparent;text-align:left;color:var(--ink);cursor:pointer;transition:background .2s}
+.song-row:hover,.song-row:focus-visible{background:#fff1f6;outline:none}
+.song-row-cover{width:38px;height:38px;flex-basis:38px;font-size:17px}
+.song-row-details{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
+.song-row-details strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.song-row-details small{font-size:9px;color:var(--muted)}
+.song-row-play{width:28px;text-align:center;color:var(--deep);font-size:13px}
+.playlist-empty{padding:12px;color:var(--muted);font-size:11px;text-align:center}
+@media(max-width:620px){.playlist-card-expanded{gap:20px}.now-playing{gap:9px}.now-playing-cover{width:42px;height:42px;flex-basis:42px}}
+
+
+/* PETAL & PEARL — tiny flower shop game */
+.flower-shop{background:linear-gradient(180deg,#fff4f8 0%,#fffafd 100%)}
+.shop-game{max-width:940px;margin:0 auto;padding:22px;background:#fff;border:1px solid #f3dce6;border-radius:25px;box-shadow:0 20px 60px rgba(177,105,137,.13)}
+.shop-topbar{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:5px 4px 18px;border-bottom:1px solid #f7e6ed}
+.shop-brand{display:flex;align-items:center;gap:11px}.shop-brand-icon{width:45px;height:45px;display:grid;place-items:center;background:#fff0f5;border-radius:15px;font-size:25px}.shop-brand div,.shop-stats div{display:flex;flex-direction:column;gap:3px}.shop-brand strong{font:600 19px "Playfair Display",serif;color:#a95778}.shop-brand small{font-size:9px;color:#b18a9b;letter-spacing:.06em}
+.shop-stats{display:flex;gap:18px}.shop-stats div{min-width:65px}.shop-stats small{font-size:8px;letter-spacing:.15em;color:#bd8ca1}.shop-stats strong{font-size:13px;color:#99516f}
+.shop-counter-scene{position:relative;min-height:245px;margin:18px 0 20px;overflow:hidden;border:1px solid #f5dce7;border-radius:19px;background:linear-gradient(180deg,#fff0f6 0%,#fff8fb 68%,#f6e2d9 68%,#f6e2d9 100%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.shop-window{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:min(54%,330px);height:125px;border:7px solid #fff;border-radius:13px;background:linear-gradient(145deg,#e5f3f2,#f8fcf7);box-shadow:0 4px 14px #b77b9230;display:flex;align-items:flex-start;justify-content:space-around;padding:10px;color:#e5a2bc;font-size:20px}.shop-window small{position:absolute;bottom:10px;font:italic 15px "Caveat",cursive;color:#8ba99a}
+.shop-awning{position:absolute;top:125px;left:50%;transform:translateX(-50%);width:min(67%,410px);height:27px;background:repeating-linear-gradient(90deg,#eaa9c1 0 32px,#fff8fb 32px 64px);border-radius:0 0 9px 9px;display:grid;place-items:center;color:#9e5876;font:13px "Caveat",cursive;letter-spacing:.08em}.shop-awning span{background:#fff9fc;padding:1px 10px;border-radius:10px}
+.shop-display-shelf{position:absolute;top:158px;left:50%;transform:translateX(-50%);width:min(72%,470px);display:flex;justify-content:space-around;font-size:28px;filter:drop-shadow(0 3px 2px #a76c7c20)}.shop-counter{position:relative;z-index:1;width:100%;height:52px;background:#dcaeb0;border-top:7px solid #f7d9dc;display:flex;align-items:center;justify-content:center;gap:12px;color:#fff}.counter-vase{font-size:28px;transform:translateY(-14px)}.counter-note{font:italic 14px "Caveat",cursive;color:#fff8f7}
+.shop-game-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}.shop-card{padding:18px;border:1px solid #f3e0e8;border-radius:17px;background:#fffdfd}.shop-card-kicker{margin:0 0 10px;color:#c17e9a;font-size:8px;font-weight:700;letter-spacing:.17em}.customer-card{text-align:center;background:linear-gradient(160deg,#fff8fb,#fff)}.customer-avatar{width:62px;height:62px;margin:5px auto 8px;display:grid;place-items:center;background:#fff0f5;border-radius:50%;font-size:34px}.customer-card h3,.shop-subheading h3{margin:5px 0;color:#81566a;font:500 21px "Playfair Display",serif}.customer-request{min-height:50px;margin:9px auto;color:#9b7e8b;font-size:11px;line-height:1.7}.order-tag{display:inline-block;padding:6px 10px;border-radius:20px;background:#fff0f5;color:#ad6684;font-size:9px}
+.bouquet-card{text-align:center}.bouquet-preview{height:150px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;border-radius:13px;background:linear-gradient(180deg,#fff8fb,#fff1f6)}.bouquet-placeholder{font:italic 15px/1.7 "Playfair Display",serif;color:#c69aae}.bouquet-flowers{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;gap:0;padding-bottom:22px}.bouquet-flower{font-size:43px;display:inline-block;margin:0 -4px;filter:drop-shadow(0 3px 2px #8f5c6d22)}.flower-0{transform:rotate(-13deg) translateY(5px)}.flower-1{transform:rotate(7deg) translateY(-7px)}.flower-2{transform:rotate(-4deg) translateY(2px)}.flower-3{transform:rotate(12deg) translateY(-5px)}.flower-4{transform:rotate(-8deg) translateY(4px)}.bouquet-paper{position:absolute;z-index:1;bottom:7px;left:50%;transform:translateX(-50%);width:115px;height:82px;clip-path:polygon(8% 0,92% 0,70% 100%,30% 100%);background:#f5c5d5;opacity:.88}.wrap-preview-cream .bouquet-paper{background:#eadfc9}.wrap-preview-lilac .bouquet-paper{background:#d9c9ee}.wrap-preview-mint .bouquet-paper{background:#c9e5d7}.bouquet-ribbon{position:absolute;z-index:3;bottom:24px;left:50%;transform:translateX(-50%);color:#fff;font-size:18px;text-shadow:0 1px 3px #a36c83}.bouquet-count{font-size:9px;color:#ad8b9a;margin:9px 0}.bouquet-actions{display:flex;justify-content:center;gap:8px}.shop-button{border:0;border-radius:22px;padding:10px 15px;background:#b85e82;color:#fff;font-size:10px;cursor:pointer;transition:.2s}.shop-button:hover{background:#a94f73;transform:translateY(-1px)}.shop-button:disabled{opacity:.55;cursor:wait;transform:none}.shop-button-light{background:#fff2f7;color:#a65d7d;border:1px solid #f0d5e1}
+.flower-selection-card,.wrapping-card{margin-top:14px}.shop-subheading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.shop-subheading .shop-card-kicker{margin-bottom:3px}.shop-subheading h3{font-size:20px;margin:0}.shop-subheading>span{font-size:9px;color:#b69aa6}.shop-flower-options{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.shop-flower-option{min-width:0;padding:12px 5px;border:1px solid #f2e1e8;border-radius:13px;background:#fffafd;display:flex;flex-direction:column;align-items:center;gap:5px;color:#80566a;cursor:pointer;transition:.2s}.shop-flower-option:hover,.shop-flower-option.in-bouquet{background:#fff0f5;border-color:#e5a8c0;transform:translateY(-2px)}.shop-flower-option>span{font-size:28px}.shop-flower-option strong{font-size:9px}.shop-flower-option small{font-size:8px;color:#b18799;text-align:center}.wrapping-options{display:flex;gap:12px;flex-wrap:wrap}.wrap-option{display:flex;align-items:center;gap:7px;border:1px solid transparent;border-radius:22px;padding:6px 9px;background:transparent;color:#8e7180;cursor:pointer}.wrap-option.selected{border-color:#e7b4c8;background:#fff5f8}.wrap-option small{font-size:9px}.wrap-swatch{width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #ead7df}.wrap-pink{background:#efb8cb}.wrap-cream{background:#e9ddc6}.wrap-lilac{background:#cdbce7}.wrap-mint{background:#b9dcca}
+.shop-feedback{min-height:24px;margin:16px 5px 5px;text-align:center;color:#a45d7b;font:italic 17px "Playfair Display",serif}.shop-footer-note{text-align:center;color:#c1a5b1;font-size:8px;margin-top:8px}
+@media(max-width:680px){.shop-game{padding:13px;border-radius:19px}.shop-game-grid{grid-template-columns:1fr}.shop-counter-scene{min-height:215px}.shop-window{height:105px}.shop-awning{top:105px}.shop-display-shelf{top:137px}.shop-flower-options{grid-template-columns:repeat(3,minmax(0,1fr))}.shop-subheading{align-items:flex-start}.shop-subheading>span{text-align:right;max-width:110px;line-height:1.5}.shop-topbar{align-items:flex-start}.shop-stats{gap:9px}.shop-stats div{min-width:52px}.shop-brand strong{font-size:16px}}
+@media(max-width:390px){.shop-brand-icon{width:38px;height:38px}.shop-stats{gap:6px}.shop-stats strong{font-size:11px}.shop-button{padding:9px 11px}.bouquet-flower{font-size:36px}}
+
+
+/* Our Little Camera */
+.camera-section{background:#fff4f8}
+.camera-card{max-width:850px;margin:0 auto;padding:22px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+.camera-preview-wrap{position:relative;width:100%;aspect-ratio:4/3;max-height:520px;overflow:hidden;border-radius:15px;background:linear-gradient(145deg,#fbe3ec,#fff4f8);display:grid;place-items:center}
+#cameraVideo{display:block;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.camera-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#bd829a;text-align:center;gap:8px}
+.camera-placeholder span{font-size:55px}.camera-placeholder p{font-size:12px;margin:0}.camera-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:17px 0 10px}
+.camera-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #e8bfd0;border-radius:24px;padding:11px 16px;background:#fff;color:var(--deep);font-size:11px;cursor:pointer;transition:.2s}
+.camera-button:hover{background:#fff0f5;transform:translateY(-1px)}.camera-button-main{background:var(--deep);color:#fff;border-color:var(--deep)}.camera-button-main:hover{background:#a94f73}.camera-button:disabled{opacity:.45;cursor:not-allowed;transform:none}.camera-status{text-align:center;color:var(--muted);font-size:10px;line-height:1.6;min-height:18px}
+.camera-gallery-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:28px 2px 13px}.camera-gallery-heading h3{margin:0;font:500 23px "Playfair Display",serif;color:#805b6b}.camera-gallery-heading span{font-size:10px;color:var(--muted)}
+.camera-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.camera-photo-card{position:relative;margin:0;padding:7px 7px 9px;background:#fff8fb;border:1px solid #f2dce6;border-radius:10px;box-shadow:0 5px 18px rgba(177,105,137,.08)}.camera-photo-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}.camera-photo-card button{display:block;margin:7px auto 0;border:0;background:transparent;color:#a65d7d;font-size:10px;cursor:pointer}.camera-empty{grid-column:1/-1;text-align:center;padding:28px;color:#b494a3;font:italic 16px "Playfair Display",serif;background:#fffafd;border-radius:10px}
+@media(max-width:620px){.camera-card{padding:12px}.camera-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.camera-actions{gap:7px}.camera-button{padding:10px 12px;font-size:10px}}
+
+/* Petal & Pearl game upgrade */
+.shop-mute{border:1px solid #efd9e3;background:#fff5f8;color:#a65d7d;border-radius:50%;width:32px;height:32px;cursor:pointer}.shop-stats{align-items:center}.patience-wrap{margin:12px 0}.patience-label{display:flex;justify-content:space-between;color:#ad8295;font-size:9px;margin-bottom:5px;text-transform:uppercase;letter-spacing:.08em}.patience-track,.market-progress-track{height:8px;border-radius:20px;background:#f6e8ee;overflow:hidden}.patience-track span,.market-progress-track span{display:block;width:100%;height:100%;border-radius:20px;background:linear-gradient(90deg,#d9b4c5,#d98ba9);transition:width .3s}.bouquet-preview{touch-action:pan-y;isolation:isolate}.bouquet-drop-hint{position:absolute;top:10px;left:0;right:0;text-align:center;color:#c69aae;font:italic 12px "Playfair Display",serif;z-index:0;pointer-events:none}.bouquet-paper{z-index:1}.bouquet-flowers{position:absolute;inset:0;z-index:2}.placed-flower{position:absolute;left:var(--flower-x);top:var(--flower-y);transform:translate(-50%,-50%);padding:0;border:0;background:transparent;cursor:grab;touch-action:none;filter:drop-shadow(0 3px 2px #8f5c6d22);transition:left .15s,top .15s}.placed-flower:active{cursor:grabbing}.flower-svg{display:block;overflow:visible}.bouquet-stems{position:absolute;z-index:1;bottom:23px;left:50%;width:55px;height:75px;transform:translateX(-50%);border-left:2px solid #8eae82;border-right:2px solid #8eae82;opacity:.6}.bouquet-ribbon{position:absolute;z-index:4;bottom:24px;left:50%;transform:translateX(-50%);color:#fff;font-size:18px;text-shadow:0 1px 3px #a36c83;pointer-events:none}.ribbon-tied{font-size:27px;filter:drop-shadow(0 2px 2px #9d607744)}.bouquet-preview.is-wrapped .bouquet-paper{filter:drop-shadow(0 3px 3px #9c6c7b33)}.shop-flower-option:disabled{opacity:.4;filter:grayscale(.4);cursor:not-allowed}.shop-flower-option>span{min-height:45px;display:grid;place-items:center}.shop-flower-option .flower-svg{width:43px;height:43px}.stock-note{font-size:9px;color:#b18c9d;margin:10px 2px 0}.market-card,.upgrade-card{margin-top:14px}.market-progress{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;margin:4px 0 14px;color:#ad8295;font-size:9px}.market-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.market-flower{position:relative;min-width:0;padding:10px 4px;border:1px solid #f0dfe7;border-radius:13px;background:#fffafd;color:#80566a;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;transition:.2s}.market-flower strong{font-size:9px;text-align:center}.market-flower small{font-size:8px;color:#b18799;text-align:center}.market-flower.locked .market-silhouette{filter:brightness(.45) grayscale(1);opacity:.42}.market-flower.owned{background:#fff1f6;border-color:#e9bdce;cursor:default}.wishlist-star{position:absolute;right:6px;top:3px;color:#c47b99;font-size:16px}.market-flower.price-shake{animation:priceShake .35s}.market-flower.unlock-sparkle{animation:unlockSparkle .7s}.upgrade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.upgrade-item{padding:12px;border:1px solid #f0dfe7;border-radius:13px;background:#fffafd;color:#80566a;text-align:left;display:flex;flex-direction:column;gap:6px;cursor:pointer}.upgrade-item strong{font:500 13px "Playfair Display",serif}.upgrade-item small{font-size:9px;line-height:1.5;color:#b18c9d}.upgrade-item b{font-size:9px;color:#ad6684}.upgrade-item:disabled{opacity:.6;cursor:default}.day-summary{margin-top:14px;padding:20px;text-align:center;border:1px dashed #e6b5c9;border-radius:16px;background:#fff6fa}.day-summary h3{font:500 22px "Playfair Display",serif;color:#81566a;margin:5px}.day-summary p{font-size:11px;color:#a17e8e}.coin-pop{display:inline-block;animation:coinPop .55s}.petal-burst{position:fixed;z-index:9999;pointer-events:none;color:#d987a8;font-size:21px;animation:petalBurst .65s ease-out forwards}.shop-confetti{position:absolute;inset:12px 0 auto;text-align:center;z-index:8;color:#d78cac;font-size:25px;letter-spacing:9px;pointer-events:none;animation:confetti .9s ease-out forwards}.bouquet-actions{flex-wrap:wrap}.bouquet-actions .shop-button{font-size:9px;padding:9px 12px}.shop-footer-note{margin-top:10px}
+@keyframes coinPop{0%{transform:scale(1)}45%{transform:scale(1.35);color:#d49a3d}100%{transform:scale(1)}}@keyframes petalBurst{0%{opacity:0;transform:scale(.4) rotate(0)}30%{opacity:1}100%{opacity:0;transform:scale(1.7) rotate(35deg) translateY(-28px)}}@keyframes confetti{0%{opacity:0;transform:translateY(8px) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translateY(-22px) scale(1.2)}}@keyframes priceShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}@keyframes unlockSparkle{0%{box-shadow:0 0 0 #f2c1d3}45%{box-shadow:0 0 18px #eab0c8}100%{box-shadow:0 0 0 #f2c1d3}}
+@media(max-width:680px){.market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.upgrade-grid{grid-template-columns:1fr}.market-progress{grid-template-columns:1fr;gap:6px}.shop-stats{gap:8px}.shop-stats div{min-width:43px}.bouquet-preview{height:175px}.bouquet-actions{gap:6px}.bouquet-actions .shop-button{flex:1 1 38%}}
+
+.wrap-option.wrap-locked{opacity:.42;filter:grayscale(.5);}
+
+.shop-flower-option{touch-action:none;user-select:none;-webkit-user-select:none}.placed-flower{touch-action:none}
+
+.shop-game.shop-decorated .shop-counter-scene{box-shadow:inset 0 0 0 3px #f6dce7}.shop-game.shop-pearl-vase .counter-vase{color:#fff;text-shadow:0 0 8px #fff,0 0 14px #dba5bd;transform:translateY(-16px) scale(1.2)}
+
+
+/* Camera enhancements: front/back toggle, timestamp and editable captions */
+.camera-preview-wrap.rear-camera #cameraVideo{transform:none}
+.camera-caption-label{display:block;margin:14px 2px 6px;color:#96677c;font-size:10px;font-weight:600;letter-spacing:.06em}
+.camera-caption-input,.saved-photo-caption{width:100%;box-sizing:border-box;border:1px solid #efd8e3;border-radius:10px;background:#fffafd;padding:11px 13px;color:#765566;font:12px "DM Sans",sans-serif;outline:none}
+.camera-caption-input:focus,.saved-photo-caption:focus{border-color:#c47e9d;box-shadow:0 0 0 3px #f8e6ee}
+.camera-photo-date{display:block;margin:8px 2px 9px;color:#a77f91;font-size:9px;line-height:1.5}
+.saved-caption-label{display:block;margin:0 2px 5px;color:#96677c;font-size:9px;letter-spacing:.05em}
+.saved-photo-caption{font-size:10px;resize:vertical;min-height:54px;padding:8px}
+.camera-photo-actions{display:flex;justify-content:space-between;gap:6px;margin-top:6px}
+.camera-photo-actions button{border:0;background:transparent;color:#a65d7d;font-size:9px;cursor:pointer;padding:5px}
+.camera-photo-actions button:hover{text-decoration:underline}
+.camera-photo-card{min-width:0}
+
+/* Playlist layout polish: wider, balanced album art and a taller song library */
+.playlist-card-expanded{max-width:1120px;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:48px;padding:54px;align-items:start}
+.playlist-card-expanded .record-art{min-height:330px;position:sticky;top:28px}
+.playlist-card-expanded .record{width:220px;height:220px}
+.playlist-info{min-width:0;width:100%}
+.playlist-info h2{line-height:1.12;margin:8px 0 12px}
+.playlist-info>p:not(.eyebrow):not(.tiny-hint){margin:0 0 18px}
+.playlist-info .now-playing{margin-top:16px}
+.playlist-info .song-progress-wrap{margin-bottom:18px}
+.playlist-info .song-list{max-height:430px;min-height:180px;overscroll-behavior:contain;padding-right:6px}
+.playlist-info .song-row{min-height:54px;padding:7px 10px}
+.playlist-info .song-row-details strong{font-size:12px}
+.playlist-info .song-row-details small{font-size:10px}
+.playlist-info .tiny-hint{margin-top:17px;font-size:10px}
+@media(max-width:850px){.playlist-card-expanded{max-width:720px;grid-template-columns:1fr;gap:24px;padding:34px}.playlist-card-expanded .record-art{position:relative;top:auto;min-height:230px}.playlist-card-expanded .record{width:170px;height:170px}}
+@media(max-width:620px){.playlist-card-expanded{padding:20px;gap:20px}.playlist-card-expanded .record-art{min-height:190px}.playlist-card-expanded .record{width:145px;height:145px}.playlist-info h2{font-size:34px}.playlist-info .song-list{max-height:360px}.camera-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== Petal & Pearl: illustrated art layer ===== */
+.shop-counter-scene{display:block;min-height:0;background:#fde8f1}.scene-svg{display:block;width:100%;height:auto}
+.bouquet-preview{height:auto;aspect-ratio:5/4;max-width:400px;margin:0 auto;background:radial-gradient(ellipse at 50% 85%,#fff 0%,#fff3f8 70%)}
+.bq-layer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.bq-back{z-index:1}.bq-stems{z-index:2}.bq-front{z-index:3}
+.bouquet-flowers{position:absolute;inset:0;z-index:4}
+.bouquet-drop-hint{top:6px;z-index:5}
+.placed-flower{width:18%;filter:drop-shadow(0 2px 2px #8f5c6d30)}.placed-flower span{display:block;transform:rotate(var(--rot,0deg));transform-origin:50% 90%;animation:flowerSway 5s ease-in-out var(--d,0s) infinite alternate}
+.placed-flower svg{width:100%;height:auto}
+.is-wrapped .placed-flower{cursor:default}
+.shop-flower-option .bucket-svg{width:64px;height:64px}.shop-flower-option>span{min-height:64px}
+.market-silhouette .flower-svg{width:48px;height:48px}
+.drag-ghost{position:fixed;left:0;top:0;z-index:9999;width:56px;height:56px;pointer-events:none;opacity:.92;filter:drop-shadow(0 6px 5px #8f5c6d40);will-change:transform}
+.wrap-in{animation:wrapIn .45s ease-out}.bow-pop{transform-box:fill-box;transform-origin:center;animation:bowPop .5s cubic-bezier(.3,1.6,.5,1)}
+.petal-burst{width:0;height:0;font-size:0}.petal-burst i,.shop-confetti i{position:absolute;display:block;width:9px;height:13px;border-radius:70% 0 70% 0;background:#f3a9c3;border:1px solid #d9789d}
+.petal-burst i{left:-4px;top:-6px;animation:petalFly .7s ease-out forwards}.petal-burst i:nth-child(2n){background:#fbd5e2}.petal-burst i:nth-child(3n){background:#fff4c9;border-color:#e0b64f}
+.shop-confetti{inset:0;overflow:hidden;font-size:0;letter-spacing:0}.shop-confetti i{left:var(--x);top:-14px;animation:petalFall 1.5s ease-in var(--d) forwards}
+@keyframes flowerSway{to{transform:rotate(calc(var(--rot,0deg) + 3deg))}}
+@keyframes wrapIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes bowPop{from{opacity:0;transform:scale(.2) rotate(-25deg)}to{opacity:1;transform:none}}
+@keyframes petalFly{from{opacity:1;transform:translate(0,0) rotate(0)}to{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+@keyframes petalFall{from{opacity:1;transform:translateY(0) rotate(0)}to{opacity:0;transform:translateY(190px) rotate(var(--r))}}
+@media(prefers-reduced-motion:reduce){.placed-flower span{animation:none}}
+
+/* ===== Letters: scrollable popup ===== */
+body.modal-open{overflow:hidden}
+.modal-paper{display:flex;flex-direction:column;padding:0;overflow:hidden;max-height:min(88vh,860px);max-height:min(88dvh,860px)}
+.modal-scroll{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:48px 42px 40px;scrollbar-width:thin;scrollbar-color:#e3b4c8 transparent}
+.modal-scroll::-webkit-scrollbar{width:8px}.modal-scroll::-webkit-scrollbar-thumb{background:#e3b4c8;border-radius:8px}
+.modal-paper>.modal-close{z-index:2;width:34px;height:34px;border-radius:50%;background:#fffafc;box-shadow:0 0 0 1px #f1d5e0;line-height:1}
+.modal-paper::after{content:"";position:absolute;left:0;right:8px;bottom:0;height:26px;pointer-events:none;background:linear-gradient(transparent,#fffafc)}
+.modal-scroll>p:not(.eyebrow){font:17px/1.9 "Playfair Display",serif;color:#806675;white-space:pre-line}
+@media(max-width:620px){.modal{padding:12px}.modal-scroll{padding:44px 24px 34px}.modal-scroll>p:not(.eyebrow){font-size:16px}}

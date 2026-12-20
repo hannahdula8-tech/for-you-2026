@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f6">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="For You">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>To My Favorite Person ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">♡ <span>our little universe</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#story">our story</a>
+      <a href="#memories">memories</a>
+      <a href="#camera">camera</a>
+      <a href="#letters">letters</a>
+      <a href="#flowerShop">flower shop</a>
+      <a href="#days">our days</a>
+    </nav>
+    <button class="music-button" id="musicToggle" type="button" aria-label="Play music">♫ <span>music</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-decor decor-one">✿</div><div class="hero-decor decor-two">♡</div>
+      <p class="eyebrow">a little something made just for you</p>
+      <h1>To My <em>Favorite</em><br>Person</h1>
+      <p class="hero-copy">A tiny corner of the internet filled with pieces of us, little memories, and all the things I want you to know.</p>
+      <a class="primary-button" href="#story">open your little surprise <span>♡</span></a>
+      <div class="hero-note">made with love, always</div>
+      <div class="hero-sticker">for Ely<br><span>♡</span></div>
+    </section>
+
+    <section class="intro section narrow" id="story">
+      <p class="eyebrow">chapter one · the beginning</p>
+      <h2>Every little thing<br>led me to <em>you.</em></h2>
+      <p class="section-copy">Somehow, among all the people and all the places, our paths crossed. This is a little collection of the moments that became our story. And the best part? We are still writing it.</p>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot">♡</span><div><small>THE BEGINNING</small><h3>When our story started</h3><p>Ely & Mai</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot">✿</span><div><small>A LITTLE CLOSER</small><h3>When you became special</h3><p>A random day that became special for both of us.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot">∞</span><div><small>STILL US</small><h3>And every day after</h3><p>Me and you foreverrr.</p></div></article>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading"><p class="eyebrow">chapter two · collected moments</p><h2>The Museum <em>of Us</em></h2><p class="section-copy">Little snapshots of a story I never want to forget.</p></div>
+      <div id="museumCollections" class="museum-collections"></div>
+    </section>
+
+    <section class="camera-section section" id="camera">
+      <div class="section-heading">
+        <p class="eyebrow">little moments, saved forever</p>
+        <h2>Our Little <em>Camera</em></h2>
+        <p class="section-copy">Take a new photo or add one from your device. Your saved pictures stay in this browser on this device. ♡</p>
+      </div>
+      <div class="camera-card">
+        <div class="camera-preview-wrap">
+          <video id="cameraVideo" autoplay playsinline muted></video>
+          <canvas id="cameraCanvas" hidden></canvas>
+          <div class="camera-placeholder" id="cameraPlaceholder"><span>♡</span><p>Your camera preview will appear here.</p></div>
+        </div>
+        <div class="camera-actions">
+          <button class="camera-button" id="startCamera" type="button">Turn on camera</button>
+          <button class="camera-button" id="switchCamera" type="button" disabled>Use back camera ↻</button>
+          <button class="camera-button camera-button-main" id="takePhoto" type="button" disabled>Take photo ♡</button>
+          <button class="camera-button camera-button-light" id="stopCamera" type="button" disabled>Turn off</button>
+          <label class="camera-button camera-button-light camera-upload" for="cameraUpload">Choose a photo</label>
+          <input id="cameraUpload" type="file" accept="image/*" hidden>
+        </div>
+        <label class="camera-caption-label" for="cameraCaptionInput">Caption for your next photo</label>
+        <input class="camera-caption-input" id="cameraCaptionInput" type="text" maxlength="120" placeholder="Write a little memory... ♡">
+        <p class="camera-status" id="cameraStatus" aria-live="polite">Allow camera access when your browser asks. You can also choose an existing photo.</p>
+        <div class="camera-gallery-heading"><h3>Our saved snapshots</h3><span id="cameraPhotoCount">0 photos</span></div>
+        <div class="camera-gallery" id="cameraGallery"><p class="camera-empty">Your captured photos will appear here. ♡</p></div>
+      </div>
+    </section>
+
+    <section class="letters section" id="letters">
+      <div class="section-heading"><p class="eyebrow">chapter three · whenever you need it</p><h2>Open <em>When...</em></h2><p class="section-copy">Little letters for different kinds of days. Choose one and let it remind you how loved you are.</p></div>
+      <div class="letter-grid">
+        <button class="letter-card" data-letter="sad"><span>☁</span><strong>you feel sad</strong><small>a little comfort</small></button>
+        <button class="letter-card" data-letter="miss"><span>♡</span><strong>you miss me</strong><small>a reminder we're close</small></button>
+        <button class="letter-card" data-letter="reassurance"><span>✿</span><strong>you need reassurance</strong><small>read this slowly</small></button>
+        <button class="letter-card" data-letter="encouragement"><span>☀</span><strong>you need encouragement</strong><small>you can do this</small></button>
+        <button class="letter-card" data-letter="loved"><span>💌</span><strong>you want to feel loved</strong><small>this one's for you</small></button>
+      </div>
+    </section>
+
+    <section class="reasons section">
+      <div class="section-heading"><p class="eyebrow">chapter four · little things i adore</p><h2>Reasons I <em>appreciate you</em></h2><p class="section-copy">Tap a heart to reveal a reason.</p></div>
+      <div class="reason-display"><span class="big-heart">♡</span><p id="reasonText">You make ordinary moments feel special.</p><button class="outline-button" id="reasonButton">another reason ↗</button></div>
+    </section>
+
+    <section class="playlist section" id="playlist">
+      <div class="playlist-card playlist-card-expanded">
+        <div class="record-art"><div class="record"><span>♡</span></div><span class="record-sparkle">✧</span></div>
+        <div class="playlist-info">
+          <p class="eyebrow">chapter five · songs that feel like you</p>
+          <h2>Our Little <em>Playlist</em></h2>
+          <p>Some songs carry memories, feelings, and words that are hard to say.</p>
+          <div class="now-playing">
+            <div class="now-playing-cover" id="nowPlayingCover">♫</div>
+            <div class="now-playing-text"><strong id="trackTitle">Choose a song</strong><small id="trackStatus">your little soundtrack ♡</small></div>
+            <button id="audioPlay" class="play-control" aria-label="Play or pause">▶</button>
+          </div>
+          <div class="song-progress-wrap">
+            <input id="songProgress" class="song-progress" type="range" min="0" max="100" value="0" aria-label="Song progress">
+            <div class="song-times"><span id="songCurrentTime">0:00</span><span id="songDuration">0:00</span></div>
+          </div>
+          <div class="playlist-list-heading"><span>YOUR SONGS</span><span id="playlistCount">0 songs</span></div>
+          <div class="song-list" id="songList" aria-label="Playlist songs"></div>
+          <audio id="audioPlayer" preload="metadata"></audio>
+          <p class="tiny-hint">Tell Mai if you want to add more songsss <code>MWAA</code>  <code>!</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="flower-shop section" id="flowerShop">
+  <div class="section-heading">
+    <p class="eyebrow">chapter six · a tiny business of blooms</p>
+    <h2>Ely's Little <em>Flower Shop</em></h2>
+    <p class="section-copy">Take orders, make pretty bouquets, and fill the shop with a little happiness. ♡</p>
+  </div>
+  <div class="shop-game">
+    <div class="shop-topbar"><div class="shop-brand"><span class="shop-brand-icon">✿</span><div><strong>petal & pearl</strong><small>little flowers, lots of love</small></div></div><div class="shop-stats"><div><small>COINS</small><strong>◉ <span id="shopCoins">0</span></strong></div><div><small>DAY</small><strong>☼ <span id="shopDay">1</span></strong></div><div><small>ORDERS</small><strong>♡ <span id="shopOrders">0</span></strong></div><button class="shop-mute" id="shopMute" type="button" aria-label="Mute sounds">♫</button></div></div>
+    <div class="shop-counter-scene" id="shopScene"></div>
+    <div class="shop-game-grid"><section class="shop-card customer-card"><p class="shop-card-kicker">✉ CUSTOMER ORDER</p><div class="customer-avatar" id="shopCustomerAvatar">🐰</div><h3 id="shopCustomerName">A little visitor</h3><p class="customer-request" id="shopCustomerRequest">A lovely bouquet, please!</p><div class="patience-wrap"><div class="patience-label"><span>patience</span><strong id="patienceText">100%</strong></div><div class="patience-track"><span id="patienceBar"></span></div></div><div class="order-tag" id="shopOrderTag">New order ♡</div></section>
+    <section class="shop-card bouquet-card"><p class="shop-card-kicker">♡ YOUR BOUQUET · DRAG TO ARRANGE</p><div class="bouquet-preview wrap-preview-pink" id="bouquetPreview"><div class="bouquet-drop-hint">Drag flowers here ♡</div><div class="bouquet-paper"></div><div class="bouquet-ribbon" id="bouquetRibbon">♡</div></div><p class="bouquet-count"><span id="bouquetCount">0</span> / <span id="bouquetTarget">3</span> flowers in cone</p><div class="bouquet-actions"><button class="shop-button shop-button-light" id="clearBouquet" type="button">Clear</button><button class="shop-button" id="wrapBouquet" type="button">Wrap bouquet</button><button class="shop-button" id="tieRibbon" type="button" disabled>Tie ribbon</button><button class="shop-button" id="deliverBouquet" type="button" disabled>Deliver ♡</button></div><p class="tiny-hint">Move flowers around · drag them outside the cone to remove</p></section></div>
+    <section class="shop-card flower-selection-card"><div class="shop-subheading"><div><p class="shop-card-kicker">STEP ONE</p><h3>Fresh flower shelf</h3></div><span>drag a bloom into your cone</span></div><div class="shop-flower-options" id="shopFlowerOptions"></div><p class="stock-note" id="stockNote"></p></section>
+    <section class="shop-card wrapping-card"><div class="shop-subheading"><div><p class="shop-card-kicker">STEP TWO</p><h3>Choose your wrapping</h3></div><span>pick a paper for the bouquet</span></div><div class="wrapping-options" id="wrappingOptions"><button class="wrap-option selected" type="button" data-wrap="pink"><span class="wrap-swatch wrap-pink"></span><small>Blush pink</small></button><button class="wrap-option" type="button" data-wrap="cream"><span class="wrap-swatch wrap-cream"></span><small>Vanilla</small></button><button class="wrap-option" type="button" data-wrap="lilac"><span class="wrap-swatch wrap-lilac"></span><small>Lavender</small></button><button class="wrap-option" type="button" data-wrap="mint"><span class="wrap-swatch wrap-mint"></span><small>Mint</small></button></div></section>
+    <section class="shop-card market-card"><div class="shop-subheading"><div><p class="shop-card-kicker">GROW YOUR LITTLE BUSINESS</p><h3>Flower Market</h3></div><span>permanent shelf unlocks</span></div><div class="market-progress"><span id="shopLevel">Shop level 1</span><div class="market-progress-track"><span id="unlockProgress"></span></div><span id="unlockProgressText">0 / 6 flowers unlocked</span></div><div class="market-grid" id="flowerMarket"></div></section>
+    <section class="shop-card upgrade-card"><div class="shop-subheading"><div><p class="shop-card-kicker">A LITTLE SHOP MAKEOVER</p><h3>Shop upgrades</h3></div><span>use your earned coins</span></div><div class="upgrade-grid" id="shopUpgrades"></div></section>
+    <section class="day-summary" id="daySummary" hidden><p class="shop-card-kicker">DAY COMPLETE</p><h3>A lovely day of blooms!</h3><p id="daySummaryText"></p><button class="shop-button" id="nextDay" type="button">Open tomorrow's shop ♡</button></section>
+    <p class="shop-feedback" id="shopFeedback" aria-live="polite">A new customer is waiting! Let's make their bouquet. ♡</p><div class="shop-footer-note">Your little shop is a fresh game each time this page is reloaded. ♡</div>
+  </div>
+</section>
+
+<section class="days section" id="days">
+      <div class="section-heading"><p class="eyebrow">chapter seven · time with you</p><h2>Days <em>With You</em></h2><p class="section-copy">One date became so many moments. Here's to the time we've shared and all the days ahead.</p></div>
+      <div class="counter-card"><div class="counter-number" id="daysTogether">—</div><p>days of us</p><div class="counter-divider"></div><p class="anniversary-label">our anniversary</p><strong id="anniversaryDate">March 12, 2026</strong><div class="countdown" id="anniversaryCountdown"></div></div>
+    </section>
+
+    <section class="final-letter section" id="final">
+      <div class="envelope-wrap">
+        <p class="eyebrow">the last little thing · but never the last page</p>
+        <h2>One Last <em>Thing</em></h2>
+        <p class="section-copy">There's something I want you to keep close.</p>
+        <button class="envelope" id="openEnvelope" aria-label="Open your letter"><span class="envelope-heart">♡</span><span class="envelope-label">for you</span></button>
+        <p class="tiny-hint">tap the envelope</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div>made for you, with all my heart ♡</div><small>our little universe · <span id="footerYear"></span></small><a href="#home">back to the top ↑</a></footer>
+
+  <div class="modal" id="messageModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="modal-paper" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close="true" aria-label="Close">×</button>
+      <div class="modal-scroll" id="modalScroll"><p class="eyebrow">a little note for you</p><h2 id="modalTitle">Dear you,</h2><p id="modalText"></p><span class="signature">always, ♡</span></div>
+    </article>
+  </div>
+  <script src="script.js"></script>
+  <script src="flowers.js"></script>
+  <script src="shop.js"></script>
+  <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))</script>
+</body>
+</html>
